@@ -32,6 +32,7 @@ enum FluentUI: string
     case AlertBadgeFilled = 'fluent-f-alert-badge';
     case AlertOffFilled = 'fluent-f-alert-off';
     case AlertOnFilled = 'fluent-f-alert-on';
+    case AlertSettingsFilled = 'fluent-f-alert-settings';
     case AlertSnoozeFilled = 'fluent-f-alert-snooze';
     case AlertUrgentFilled = 'fluent-f-alert-urgent';
     case AlignBottomFilled = 'fluent-f-align-bottom';
@@ -61,6 +62,7 @@ enum FluentUI: string
     case AnimalRabbitOffFilled = 'fluent-f-animal-rabbit-off';
     case AnimalTurtleFilled = 'fluent-f-animal-turtle';
     case AppFolderFilled = 'fluent-f-app-folder';
+    case AppFolderHintFilled = 'fluent-f-app-folder-hint';
     case AppGenericFilled = 'fluent-f-app-generic';
     case AppRecentFilled = 'fluent-f-app-recent';
     case AppTitleFilled = 'fluent-f-app-title';
@@ -195,6 +197,7 @@ enum FluentUI: string
     case ArrowSyncCheckmarkFilled = 'fluent-f-arrow-sync-checkmark';
     case ArrowSyncCircleFilled = 'fluent-f-arrow-sync-circle';
     case ArrowSyncDismissFilled = 'fluent-f-arrow-sync-dismiss';
+    case ArrowSyncHorizontalDismissFilled = 'fluent-f-arrow-sync-horizontal-dismiss';
     case ArrowSyncOffFilled = 'fluent-f-arrow-sync-off';
     case ArrowTrendingFilled = 'fluent-f-arrow-trending';
     case ArrowTrendingCheckmarkFilled = 'fluent-f-arrow-trending-checkmark';
@@ -235,6 +238,7 @@ enum FluentUI: string
     case AutoFitWidthFilled = 'fluent-f-auto-fit-width';
     case AutocorrectFilled = 'fluent-f-autocorrect';
     case AutopilotFilled = 'fluent-f-autopilot';
+    case AutopilotFaceFilled = 'fluent-f-autopilot-face';
     case AutosumFilled = 'fluent-f-autosum';
     case BackpackFilled = 'fluent-f-backpack';
     case BackpackAddFilled = 'fluent-f-backpack-add';
@@ -301,6 +305,8 @@ enum FluentUI: string
     case BookCoinsFilled = 'fluent-f-book-coins';
     case BookCompassFilled = 'fluent-f-book-compass';
     case BookContactsFilled = 'fluent-f-book-contacts';
+    case BookContactsArrowDownFilled = 'fluent-f-book-contacts-arrow-down';
+    case BookContactsPeopleFilled = 'fluent-f-book-contacts-people';
     case BookDatabaseFilled = 'fluent-f-book-database';
     case BookDefaultFilled = 'fluent-f-book-default';
     case BookDismissFilled = 'fluent-f-book-dismiss';
@@ -313,6 +319,7 @@ enum FluentUI: string
     case BookOpenGlobeFilled = 'fluent-f-book-open-globe';
     case BookOpenLightbulbFilled = 'fluent-f-book-open-lightbulb';
     case BookOpenMicrophoneFilled = 'fluent-f-book-open-microphone';
+    case BookOpenTextFilled = 'fluent-f-book-open-text';
     case BookPulseFilled = 'fluent-f-book-pulse';
     case BookQuestionMarkFilled = 'fluent-f-book-question-mark';
     case BookQuestionMarkRtlFilled = 'fluent-f-book-question-mark-rtl';
@@ -358,6 +365,7 @@ enum FluentUI: string
     case BoxMultipleArrowRightFilled = 'fluent-f-box-multiple-arrow-right';
     case BoxMultipleCheckmarkFilled = 'fluent-f-box-multiple-checkmark';
     case BoxMultipleSearchFilled = 'fluent-f-box-multiple-search';
+    case BoxQuestionMarkFilled = 'fluent-f-box-question-mark';
     case BoxSearchFilled = 'fluent-f-box-search';
     case BoxToolboxFilled = 'fluent-f-box-toolbox';
     case BracesFilled = 'fluent-f-braces';
@@ -447,6 +455,7 @@ enum FluentUI: string
     case CalendarMultipleFilled = 'fluent-f-calendar-multiple';
     case CalendarNoteFilled = 'fluent-f-calendar-note';
     case CalendarPatternFilled = 'fluent-f-calendar-pattern';
+    case CalendarPeopleFilled = 'fluent-f-calendar-people';
     case CalendarPersonFilled = 'fluent-f-calendar-person';
     case CalendarPhoneFilled = 'fluent-f-calendar-phone';
     case CalendarPlayFilled = 'fluent-f-calendar-play';
@@ -454,6 +463,7 @@ enum FluentUI: string
     case CalendarRecordFilled = 'fluent-f-calendar-record';
     case CalendarReplyFilled = 'fluent-f-calendar-reply';
     case CalendarRtlFilled = 'fluent-f-calendar-rtl';
+    case CalendarScheduleFilled = 'fluent-f-calendar-schedule';
     case CalendarSearchFilled = 'fluent-f-calendar-search';
     case CalendarSettingsFilled = 'fluent-f-calendar-settings';
     case CalendarShieldFilled = 'fluent-f-calendar-shield';
@@ -463,7 +473,9 @@ enum FluentUI: string
     case CalendarTemplateFilled = 'fluent-f-calendar-template';
     case CalendarTodayFilled = 'fluent-f-calendar-today';
     case CalendarToolboxFilled = 'fluent-f-calendar-toolbox';
+    case CalendarTwoDotsFilled = 'fluent-f-calendar-two-dots';
     case CalendarVideoFilled = 'fluent-f-calendar-video';
+    case CalendarWeekFilled = 'fluent-f-calendar-week';
     case CalendarWeekNumbersFilled = 'fluent-f-calendar-week-numbers';
     case CalendarWeekStartFilled = 'fluent-f-calendar-week-start';
     case CalendarWorkWeekFilled = 'fluent-f-calendar-work-week';
@@ -471,6 +483,7 @@ enum FluentUI: string
     case CallAddFilled = 'fluent-f-call-add';
     case CallCheckmarkFilled = 'fluent-f-call-checkmark';
     case CallChevronDownFilled = 'fluent-f-call-chevron-down';
+    case CallChevronDownCircleFilled = 'fluent-f-call-chevron-down-circle';
     case CallConnectingFilled = 'fluent-f-call-connecting';
     case CallDismissFilled = 'fluent-f-call-dismiss';
     case CallEndFilled = 'fluent-f-call-end';
@@ -501,6 +514,7 @@ enum FluentUI: string
     case CardUiFilled = 'fluent-f-card-ui';
     case CardUiInfoFilled = 'fluent-f-card-ui-info';
     case CardUiPortraitFlipFilled = 'fluent-f-card-ui-portrait-flip';
+    case CardUiSparkleFilled = 'fluent-f-card-ui-sparkle';
     case CaretDownFilled = 'fluent-f-caret-down';
     case CaretDownRightFilled = 'fluent-f-caret-down-right';
     case CaretLeftFilled = 'fluent-f-caret-left';
@@ -580,6 +594,7 @@ enum FluentUI: string
     case CheckmarkNoteFilled = 'fluent-f-checkmark-note';
     case CheckmarkSquareFilled = 'fluent-f-checkmark-square';
     case CheckmarkStarburstFilled = 'fluent-f-checkmark-starburst';
+    case CheckmarkTextBulletFilled = 'fluent-f-checkmark-text-bullet';
     case CheckmarkUnderlineCircleFilled = 'fluent-f-checkmark-underline-circle';
     case ChessFilled = 'fluent-f-chess';
     case ChevronCircleDownFilled = 'fluent-f-chevron-circle-down';
@@ -606,8 +621,10 @@ enum FluentUI: string
     case CircleHintDismissFilled = 'fluent-f-circle-hint-dismiss';
     case CircleHintHalfVerticalFilled = 'fluent-f-circle-hint-half-vertical';
     case CircleImageFilled = 'fluent-f-circle-image';
+    case CircleImageOffFilled = 'fluent-f-circle-image-off';
     case CircleLineFilled = 'fluent-f-circle-line';
     case CircleMultipleConcentricFilled = 'fluent-f-circle-multiple-concentric';
+    case CircleMultipleConcentricDashesFilled = 'fluent-f-circle-multiple-concentric-dashes';
     case CircleMultipleHintCheckmarkFilled = 'fluent-f-circle-multiple-hint-checkmark';
     case CircleMultipleSubtractCheckmarkFilled = 'fluent-f-circle-multiple-subtract-checkmark';
     case CircleOffFilled = 'fluent-f-circle-off';
@@ -645,6 +662,7 @@ enum FluentUI: string
     case ClipboardNumber123Filled = 'fluent-f-clipboard-number-123';
     case ClipboardOffFilled = 'fluent-f-clipboard-off';
     case ClipboardPasteFilled = 'fluent-f-clipboard-paste';
+    case ClipboardPeopleFilled = 'fluent-f-clipboard-people';
     case ClipboardPulseFilled = 'fluent-f-clipboard-pulse';
     case ClipboardSearchFilled = 'fluent-f-clipboard-search';
     case ClipboardSettingsFilled = 'fluent-f-clipboard-settings';
@@ -742,6 +760,7 @@ enum FluentUI: string
     case CompassTrueNorthFilled = 'fluent-f-compass-true-north';
     case ComposeFilled = 'fluent-f-compose';
     case ConferenceRoomFilled = 'fluent-f-conference-room';
+    case ConferenceRoomSparkleFilled = 'fluent-f-conference-room-sparkle';
     case ConnectedFilled = 'fluent-f-connected';
     case ConnectorFilled = 'fluent-f-connector';
     case ContactCardFilled = 'fluent-f-contact-card';
@@ -871,6 +890,7 @@ enum FluentUI: string
     case DeveloperBoardLightningToolboxFilled = 'fluent-f-developer-board-lightning-toolbox';
     case DeveloperBoardSearchFilled = 'fluent-f-developer-board-search';
     case DeviceEqFilled = 'fluent-f-device-eq';
+    case DeviceEqChevronDownFilled = 'fluent-f-device-eq-chevron-down';
     case DeviceMeetingRoomFilled = 'fluent-f-device-meeting-room';
     case DeviceMeetingRoomAllInOneFilled = 'fluent-f-device-meeting-room-all-in-one';
     case DeviceMeetingRoomBarFilled = 'fluent-f-device-meeting-room-bar';
@@ -891,6 +911,7 @@ enum FluentUI: string
     case DismissSquareFilled = 'fluent-f-dismiss-square';
     case DismissSquareMultipleFilled = 'fluent-f-dismiss-square-multiple';
     case DiversityFilled = 'fluent-f-diversity';
+    case DividerHorizontalTextFilled = 'fluent-f-divider-horizontal-text';
     case DividerShortFilled = 'fluent-f-divider-short';
     case DividerTallFilled = 'fluent-f-divider-tall';
     case DockFilled = 'fluent-f-dock';
@@ -917,6 +938,7 @@ enum FluentUI: string
     case DocumentCatchUpFilled = 'fluent-f-document-catch-up';
     case DocumentCheckmarkFilled = 'fluent-f-document-checkmark';
     case DocumentChevronDoubleFilled = 'fluent-f-document-chevron-double';
+    case DocumentCodeFilled = 'fluent-f-document-code';
     case DocumentCopyFilled = 'fluent-f-document-copy';
     case DocumentCssFilled = 'fluent-f-document-css';
     case DocumentCsvFilled = 'fluent-f-document-csv';
@@ -929,6 +951,7 @@ enum FluentUI: string
     case DocumentEditFilled = 'fluent-f-document-edit';
     case DocumentEndnoteFilled = 'fluent-f-document-endnote';
     case DocumentErrorFilled = 'fluent-f-document-error';
+    case DocumentExcelFilled = 'fluent-f-document-excel';
     case DocumentFitFilled = 'fluent-f-document-fit';
     case DocumentFlowchartFilled = 'fluent-f-document-flowchart';
     case DocumentFolderFilled = 'fluent-f-document-folder';
@@ -961,6 +984,7 @@ enum FluentUI: string
     case DocumentMultipleSyncFilled = 'fluent-f-document-multiple-sync';
     case DocumentOnePageFilled = 'fluent-f-document-one-page';
     case DocumentOnePageAddFilled = 'fluent-f-document-one-page-add';
+    case DocumentOnePageArrowDownFilled = 'fluent-f-document-one-page-arrow-down';
     case DocumentOnePageColumnsFilled = 'fluent-f-document-one-page-columns';
     case DocumentOnePageLinkFilled = 'fluent-f-document-one-page-link';
     case DocumentOnePageMultipleFilled = 'fluent-f-document-one-page-multiple';
@@ -978,6 +1002,7 @@ enum FluentUI: string
     case DocumentPercentFilled = 'fluent-f-document-percent';
     case DocumentPersonFilled = 'fluent-f-document-person';
     case DocumentPillFilled = 'fluent-f-document-pill';
+    case DocumentPowerpointFilled = 'fluent-f-document-powerpoint';
     case DocumentPrintFilled = 'fluent-f-document-print';
     case DocumentProhibitedFilled = 'fluent-f-document-prohibited';
     case DocumentQuestionMarkFilled = 'fluent-f-document-question-mark';
@@ -1007,7 +1032,9 @@ enum FluentUI: string
     case DocumentTextExtractFilled = 'fluent-f-document-text-extract';
     case DocumentTextLinkFilled = 'fluent-f-document-text-link';
     case DocumentTextToolboxFilled = 'fluent-f-document-text-toolbox';
+    case DocumentThemeFilled = 'fluent-f-document-theme';
     case DocumentToolboxFilled = 'fluent-f-document-toolbox';
+    case DocumentTsFilled = 'fluent-f-document-ts';
     case DocumentWidthFilled = 'fluent-f-document-width';
     case DocumentWordFilled = 'fluent-f-document-word';
     case DocumentYmlFilled = 'fluent-f-document-yml';
@@ -1015,6 +1042,7 @@ enum FluentUI: string
     case DoorAddFilled = 'fluent-f-door-add';
     case DoorArrowLeftFilled = 'fluent-f-door-arrow-left';
     case DoorArrowRightFilled = 'fluent-f-door-arrow-right';
+    case DoorSearchFilled = 'fluent-f-door-search';
     case DoorTagFilled = 'fluent-f-door-tag';
     case DoubleSwipeDownFilled = 'fluent-f-double-swipe-down';
     case DoubleSwipeUpFilled = 'fluent-f-double-swipe-up';
@@ -1177,8 +1205,11 @@ enum FluentUI: string
     case FolderListFilled = 'fluent-f-folder-list';
     case FolderMailFilled = 'fluent-f-folder-mail';
     case FolderMultipleFilled = 'fluent-f-folder-multiple';
+    case FolderMultipleCheckmarkFilled = 'fluent-f-folder-multiple-checkmark';
     case FolderOpenFilled = 'fluent-f-folder-open';
+    case FolderOpenArrowRightFilled = 'fluent-f-folder-open-arrow-right';
     case FolderOpenDownFilled = 'fluent-f-folder-open-down';
+    case FolderOpenPeopleFilled = 'fluent-f-folder-open-people';
     case FolderOpenVerticalFilled = 'fluent-f-folder-open-vertical';
     case FolderPeopleFilled = 'fluent-f-folder-people';
     case FolderPersonFilled = 'fluent-f-folder-person';
@@ -1186,6 +1217,7 @@ enum FluentUI: string
     case FolderSearchFilled = 'fluent-f-folder-search';
     case FolderSwapFilled = 'fluent-f-folder-swap';
     case FolderSyncFilled = 'fluent-f-folder-sync';
+    case FolderWarningFilled = 'fluent-f-folder-warning';
     case FolderZipFilled = 'fluent-f-folder-zip';
     case FontDecreaseFilled = 'fluent-f-font-decrease';
     case FontIncreaseFilled = 'fluent-f-font-increase';
@@ -1351,6 +1383,7 @@ enum FluentUI: string
     case ImageBorderFilled = 'fluent-f-image-border';
     case ImageCircleFilled = 'fluent-f-image-circle';
     case ImageCopyFilled = 'fluent-f-image-copy';
+    case ImageDesktopFilled = 'fluent-f-image-desktop';
     case ImageDismissFilled = 'fluent-f-image-dismiss';
     case ImageEditFilled = 'fluent-f-image-edit';
     case ImageGlobeFilled = 'fluent-f-image-globe';
@@ -1396,6 +1429,8 @@ enum FluentUI: string
     case KeyboardLayoutOneHandedLeftFilled = 'fluent-f-keyboard-layout-one-handed-left';
     case KeyboardLayoutResizeFilled = 'fluent-f-keyboard-layout-resize';
     case KeyboardLayoutSplitFilled = 'fluent-f-keyboard-layout-split';
+    case KeyboardMouseFilled = 'fluent-f-keyboard-mouse';
+    case KeyboardMouseOffFilled = 'fluent-f-keyboard-mouse-off';
     case KeyboardOffFilled = 'fluent-f-keyboard-off';
     case KeyboardShiftFilled = 'fluent-f-keyboard-shift';
     case KeyboardShiftUppercaseFilled = 'fluent-f-keyboard-shift-uppercase';
@@ -1449,6 +1484,7 @@ enum FluentUI: string
     case LayoutColumnTwoSplitRightFocusTopRightFilled = 'fluent-f-layout-column-two-split-right-focus-top-right';
     case LayoutDynamicFilled = 'fluent-f-layout-dynamic';
     case LayoutInfographicFilled = 'fluent-f-layout-infographic';
+    case LayoutInfographicTwoSparkleFilled = 'fluent-f-layout-infographic-two-sparkle';
     case LayoutRowFourFilled = 'fluent-f-layout-row-four';
     case LayoutRowFourFocusBottomFilled = 'fluent-f-layout-row-four-focus-bottom';
     case LayoutRowFourFocusCenterBottomFilled = 'fluent-f-layout-row-four-focus-center-bottom';
@@ -1668,6 +1704,7 @@ enum FluentUI: string
     case NoteFilled = 'fluent-f-note';
     case NoteAddFilled = 'fluent-f-note-add';
     case NoteEditFilled = 'fluent-f-note-edit';
+    case NotePeopleFilled = 'fluent-f-note-people';
     case NotePinFilled = 'fluent-f-note-pin';
     case NotebookFilled = 'fluent-f-notebook';
     case NotebookAddFilled = 'fluent-f-notebook-add';
@@ -1675,6 +1712,7 @@ enum FluentUI: string
     case NotebookErrorFilled = 'fluent-f-notebook-error';
     case NotebookEyeFilled = 'fluent-f-notebook-eye';
     case NotebookLightningFilled = 'fluent-f-notebook-lightning';
+    case NotebookPeopleFilled = 'fluent-f-notebook-people';
     case NotebookQuestionMarkFilled = 'fluent-f-notebook-question-mark';
     case NotebookSectionFilled = 'fluent-f-notebook-section';
     case NotebookSectionArrowRightFilled = 'fluent-f-notebook-section-arrow-right';
@@ -1748,6 +1786,7 @@ enum FluentUI: string
     case PanelRightExpandFilled = 'fluent-f-panel-right-expand';
     case PanelRightGalleryFilled = 'fluent-f-panel-right-gallery';
     case PanelSeparateWindowFilled = 'fluent-f-panel-separate-window';
+    case PanelSquareRightTextFilled = 'fluent-f-panel-square-right-text';
     case PanelTopContractFilled = 'fluent-f-panel-top-contract';
     case PanelTopExpandFilled = 'fluent-f-panel-top-expand';
     case PanelTopGalleryFilled = 'fluent-f-panel-top-gallery';
@@ -1920,6 +1959,7 @@ enum FluentUI: string
     case PlugConnectedCheckmarkFilled = 'fluent-f-plug-connected-checkmark';
     case PlugConnectedSettingsFilled = 'fluent-f-plug-connected-settings';
     case PlugDisconnectedFilled = 'fluent-f-plug-disconnected';
+    case PlugPuzzleFilled = 'fluent-f-plug-puzzle';
     case PointScanFilled = 'fluent-f-point-scan';
     case PollFilled = 'fluent-f-poll';
     case PollHorizontalFilled = 'fluent-f-poll-horizontal';
@@ -2006,6 +2046,8 @@ enum FluentUI: string
     case RectangleLandscapeSyncOffFilled = 'fluent-f-rectangle-landscape-sync-off';
     case RectanglePortraitFilled = 'fluent-f-rectangle-portrait';
     case RectanglePortraitLocationTargetFilled = 'fluent-f-rectangle-portrait-location-target';
+    case RectanglePortraitSlashFilled = 'fluent-f-rectangle-portrait-slash';
+    case RectanglePortraitSlashMultipleFilled = 'fluent-f-rectangle-portrait-slash-multiple';
     case RecycleFilled = 'fluent-f-recycle';
     case RefrigeratorFilled = 'fluent-f-refrigerator';
     case RemixAddFilled = 'fluent-f-remix-add';
@@ -2035,6 +2077,8 @@ enum FluentUI: string
     case RouterFilled = 'fluent-f-router';
     case RouterOffFilled = 'fluent-f-router-off';
     case RowChildFilled = 'fluent-f-row-child';
+    case RowThreeFocusBottomPersonFilled = 'fluent-f-row-three-focus-bottom-person';
+    case RowThreeFocusTopPersonFilled = 'fluent-f-row-three-focus-top-person';
     case RowTripleFilled = 'fluent-f-row-triple';
     case RssFilled = 'fluent-f-rss';
     case RulerFilled = 'fluent-f-ruler';
@@ -2109,6 +2153,7 @@ enum FluentUI: string
     case ShapeSubtractFilled = 'fluent-f-shape-subtract';
     case ShapeUnionFilled = 'fluent-f-shape-union';
     case ShapesFilled = 'fluent-f-shapes';
+    case ShapesBrushFilled = 'fluent-f-shapes-brush';
     case ShareFilled = 'fluent-f-share';
     case ShareAndroidFilled = 'fluent-f-share-android';
     case ShareCloseTrayFilled = 'fluent-f-share-close-tray';
@@ -2260,6 +2305,7 @@ enum FluentUI: string
     case SquareMultipleFilled = 'fluent-f-square-multiple';
     case SquareShadowFilled = 'fluent-f-square-shadow';
     case SquareTextArrowRepeatAllFilled = 'fluent-f-square-text-arrow-repeat-all';
+    case SquareWidthHeightFilled = 'fluent-f-square-width-height';
     case SquaresNestedFilled = 'fluent-f-squares-nested';
     case StackFilled = 'fluent-f-stack';
     case StackAddFilled = 'fluent-f-stack-add';
@@ -2360,6 +2406,7 @@ enum FluentUI: string
     case TableCellsMergeFilled = 'fluent-f-table-cells-merge';
     case TableCellsSplitFilled = 'fluent-f-table-cells-split';
     case TableCheckerFilled = 'fluent-f-table-checker';
+    case TableColumnAddFilled = 'fluent-f-table-column-add';
     case TableColumnTopBottomFilled = 'fluent-f-table-column-top-bottom';
     case TableColumnTopBottomArrowRepeatAllFilled = 'fluent-f-table-column-top-bottom-arrow-repeat-all';
     case TableColumnTopBottomEditFilled = 'fluent-f-table-column-top-bottom-edit';
@@ -2540,6 +2587,7 @@ enum FluentUI: string
     case TextDirectionRotate90RightFilled = 'fluent-f-text-direction-rotate-90-right';
     case TextDirectionRotate90RtlFilled = 'fluent-f-text-direction-rotate-90-rtl';
     case TextDirectionVerticalFilled = 'fluent-f-text-direction-vertical';
+    case TextDropCapFilled = 'fluent-f-text-drop-cap';
     case TextEditStyleFilled = 'fluent-f-text-edit-style';
     case TextEffectsFilled = 'fluent-f-text-effects';
     case TextEffectsSparkleFilled = 'fluent-f-text-effects-sparkle';
@@ -2613,6 +2661,7 @@ enum FluentUI: string
     case TextParagraphDirectionRightFilled = 'fluent-f-text-paragraph-direction-right';
     case TextPercentFilled = 'fluent-f-text-percent';
     case TextPeriodAsteriskFilled = 'fluent-f-text-period-asterisk';
+    case TextPlainFilled = 'fluent-f-text-plain';
     case TextPositionBehindFilled = 'fluent-f-text-position-behind';
     case TextPositionFrontFilled = 'fluent-f-text-position-front';
     case TextPositionLineFilled = 'fluent-f-text-position-line';
@@ -2625,6 +2674,8 @@ enum FluentUI: string
     case TextProofingToolsFilled = 'fluent-f-text-proofing-tools';
     case TextQuoteFilled = 'fluent-f-text-quote';
     case TextQuoteOpeningFilled = 'fluent-f-text-quote-opening';
+    case TextReplaceFilled = 'fluent-f-text-replace';
+    case TextRichFilled = 'fluent-f-text-rich';
     case TextSortAscendingFilled = 'fluent-f-text-sort-ascending';
     case TextSortDescendingFilled = 'fluent-f-text-sort-descending';
     case TextStrikethroughFilled = 'fluent-f-text-strikethrough';
@@ -2660,6 +2711,7 @@ enum FluentUI: string
     case TextboxRotate90Filled = 'fluent-f-textbox-rotate-90';
     case TextboxSettingsFilled = 'fluent-f-textbox-settings';
     case ThinkingFilled = 'fluent-f-thinking';
+    case ThreatActorFilled = 'fluent-f-threat-actor';
     case ThumbDislikeFilled = 'fluent-f-thumb-dislike';
     case ThumbLikeFilled = 'fluent-f-thumb-like';
     case ThumbLikeDislikeFilled = 'fluent-f-thumb-like-dislike';
@@ -2740,6 +2792,7 @@ enum FluentUI: string
     case VideoBackgroundEffectHorizontalFilled = 'fluent-f-video-background-effect-horizontal';
     case VideoBluetoothFilled = 'fluent-f-video-bluetooth';
     case VideoChatFilled = 'fluent-f-video-chat';
+    case VideoChevronDownFilled = 'fluent-f-video-chevron-down';
     case VideoClipFilled = 'fluent-f-video-clip';
     case VideoClipMultipleFilled = 'fluent-f-video-clip-multiple';
     case VideoClipOffFilled = 'fluent-f-video-clip-off';
@@ -2832,6 +2885,7 @@ enum FluentUI: string
     case WindowAdPersonFilled = 'fluent-f-window-ad-person';
     case WindowAppsFilled = 'fluent-f-window-apps';
     case WindowArrowUpFilled = 'fluent-f-window-arrow-up';
+    case WindowArrowUpRightFilled = 'fluent-f-window-arrow-up-right';
     case WindowBrushFilled = 'fluent-f-window-brush';
     case WindowBulletListFilled = 'fluent-f-window-bullet-list';
     case WindowBulletListAddFilled = 'fluent-f-window-bullet-list-add';
@@ -2856,6 +2910,7 @@ enum FluentUI: string
     case WindowNewFilled = 'fluent-f-window-new';
     case WindowNewRotate180Filled = 'fluent-f-window-new-rotate-180';
     case WindowPlayFilled = 'fluent-f-window-play';
+    case WindowRectanglePortraitFilled = 'fluent-f-window-rectangle-portrait';
     case WindowSettingsFilled = 'fluent-f-window-settings';
     case WindowShieldFilled = 'fluent-f-window-shield';
     case WindowTextFilled = 'fluent-f-window-text';
@@ -2899,6 +2954,7 @@ enum FluentUI: string
     case AlertBadge = 'fluent-o-alert-badge';
     case AlertOff = 'fluent-o-alert-off';
     case AlertOn = 'fluent-o-alert-on';
+    case AlertSettings = 'fluent-o-alert-settings';
     case AlertSnooze = 'fluent-o-alert-snooze';
     case AlertUrgent = 'fluent-o-alert-urgent';
     case AlignBottom = 'fluent-o-align-bottom';
@@ -2928,6 +2984,7 @@ enum FluentUI: string
     case AnimalRabbitOff = 'fluent-o-animal-rabbit-off';
     case AnimalTurtle = 'fluent-o-animal-turtle';
     case AppFolder = 'fluent-o-app-folder';
+    case AppFolderHint = 'fluent-o-app-folder-hint';
     case AppGeneric = 'fluent-o-app-generic';
     case AppRecent = 'fluent-o-app-recent';
     case AppTitle = 'fluent-o-app-title';
@@ -3062,6 +3119,7 @@ enum FluentUI: string
     case ArrowSyncCheckmark = 'fluent-o-arrow-sync-checkmark';
     case ArrowSyncCircle = 'fluent-o-arrow-sync-circle';
     case ArrowSyncDismiss = 'fluent-o-arrow-sync-dismiss';
+    case ArrowSyncHorizontalDismiss = 'fluent-o-arrow-sync-horizontal-dismiss';
     case ArrowSyncOff = 'fluent-o-arrow-sync-off';
     case ArrowTrending = 'fluent-o-arrow-trending';
     case ArrowTrendingCheckmark = 'fluent-o-arrow-trending-checkmark';
@@ -3102,6 +3160,7 @@ enum FluentUI: string
     case AutoFitWidth = 'fluent-o-auto-fit-width';
     case Autocorrect = 'fluent-o-autocorrect';
     case Autopilot = 'fluent-o-autopilot';
+    case AutopilotFace = 'fluent-o-autopilot-face';
     case Autosum = 'fluent-o-autosum';
     case Backpack = 'fluent-o-backpack';
     case BackpackAdd = 'fluent-o-backpack-add';
@@ -3168,6 +3227,8 @@ enum FluentUI: string
     case BookCoins = 'fluent-o-book-coins';
     case BookCompass = 'fluent-o-book-compass';
     case BookContacts = 'fluent-o-book-contacts';
+    case BookContactsArrowDown = 'fluent-o-book-contacts-arrow-down';
+    case BookContactsPeople = 'fluent-o-book-contacts-people';
     case BookDatabase = 'fluent-o-book-database';
     case BookDismiss = 'fluent-o-book-dismiss';
     case BookExclamationMark = 'fluent-o-book-exclamation-mark';
@@ -3179,6 +3240,7 @@ enum FluentUI: string
     case BookOpenGlobe = 'fluent-o-book-open-globe';
     case BookOpenLightbulb = 'fluent-o-book-open-lightbulb';
     case BookOpenMicrophone = 'fluent-o-book-open-microphone';
+    case BookOpenText = 'fluent-o-book-open-text';
     case BookPulse = 'fluent-o-book-pulse';
     case BookQuestionMark = 'fluent-o-book-question-mark';
     case BookQuestionMarkRtl = 'fluent-o-book-question-mark-rtl';
@@ -3224,6 +3286,7 @@ enum FluentUI: string
     case BoxMultipleArrowRight = 'fluent-o-box-multiple-arrow-right';
     case BoxMultipleCheckmark = 'fluent-o-box-multiple-checkmark';
     case BoxMultipleSearch = 'fluent-o-box-multiple-search';
+    case BoxQuestionMark = 'fluent-o-box-question-mark';
     case BoxSearch = 'fluent-o-box-search';
     case BoxToolbox = 'fluent-o-box-toolbox';
     case Braces = 'fluent-o-braces';
@@ -3313,6 +3376,7 @@ enum FluentUI: string
     case CalendarMultiple = 'fluent-o-calendar-multiple';
     case CalendarNote = 'fluent-o-calendar-note';
     case CalendarPattern = 'fluent-o-calendar-pattern';
+    case CalendarPeople = 'fluent-o-calendar-people';
     case CalendarPerson = 'fluent-o-calendar-person';
     case CalendarPhone = 'fluent-o-calendar-phone';
     case CalendarPlay = 'fluent-o-calendar-play';
@@ -3320,6 +3384,7 @@ enum FluentUI: string
     case CalendarRecord = 'fluent-o-calendar-record';
     case CalendarReply = 'fluent-o-calendar-reply';
     case CalendarRtl = 'fluent-o-calendar-rtl';
+    case CalendarSchedule = 'fluent-o-calendar-schedule';
     case CalendarSearch = 'fluent-o-calendar-search';
     case CalendarSettings = 'fluent-o-calendar-settings';
     case CalendarShield = 'fluent-o-calendar-shield';
@@ -3329,7 +3394,9 @@ enum FluentUI: string
     case CalendarTemplate = 'fluent-o-calendar-template';
     case CalendarToday = 'fluent-o-calendar-today';
     case CalendarToolbox = 'fluent-o-calendar-toolbox';
+    case CalendarTwoDots = 'fluent-o-calendar-two-dots';
     case CalendarVideo = 'fluent-o-calendar-video';
+    case CalendarWeek = 'fluent-o-calendar-week';
     case CalendarWeekNumbers = 'fluent-o-calendar-week-numbers';
     case CalendarWeekStart = 'fluent-o-calendar-week-start';
     case CalendarWorkWeek = 'fluent-o-calendar-work-week';
@@ -3337,6 +3404,7 @@ enum FluentUI: string
     case CallAdd = 'fluent-o-call-add';
     case CallCheckmark = 'fluent-o-call-checkmark';
     case CallChevronDown = 'fluent-o-call-chevron-down';
+    case CallChevronDownCircle = 'fluent-o-call-chevron-down-circle';
     case CallConnecting = 'fluent-o-call-connecting';
     case CallDismiss = 'fluent-o-call-dismiss';
     case CallEnd = 'fluent-o-call-end';
@@ -3367,6 +3435,7 @@ enum FluentUI: string
     case CardUi = 'fluent-o-card-ui';
     case CardUiInfo = 'fluent-o-card-ui-info';
     case CardUiPortraitFlip = 'fluent-o-card-ui-portrait-flip';
+    case CardUiSparkle = 'fluent-o-card-ui-sparkle';
     case CaretDown = 'fluent-o-caret-down';
     case CaretDownRight = 'fluent-o-caret-down-right';
     case CaretLeft = 'fluent-o-caret-left';
@@ -3446,6 +3515,7 @@ enum FluentUI: string
     case CheckmarkNote = 'fluent-o-checkmark-note';
     case CheckmarkSquare = 'fluent-o-checkmark-square';
     case CheckmarkStarburst = 'fluent-o-checkmark-starburst';
+    case CheckmarkTextBullet = 'fluent-o-checkmark-text-bullet';
     case CheckmarkUnderlineCircle = 'fluent-o-checkmark-underline-circle';
     case Chess = 'fluent-o-chess';
     case ChevronCircleDown = 'fluent-o-chevron-circle-down';
@@ -3472,8 +3542,10 @@ enum FluentUI: string
     case CircleHintDismiss = 'fluent-o-circle-hint-dismiss';
     case CircleHintHalfVertical = 'fluent-o-circle-hint-half-vertical';
     case CircleImage = 'fluent-o-circle-image';
+    case CircleImageOff = 'fluent-o-circle-image-off';
     case CircleLine = 'fluent-o-circle-line';
     case CircleMultipleConcentric = 'fluent-o-circle-multiple-concentric';
+    case CircleMultipleConcentricDashes = 'fluent-o-circle-multiple-concentric-dashes';
     case CircleMultipleHintCheckmark = 'fluent-o-circle-multiple-hint-checkmark';
     case CircleMultipleSubtractCheckmark = 'fluent-o-circle-multiple-subtract-checkmark';
     case CircleOff = 'fluent-o-circle-off';
@@ -3511,6 +3583,7 @@ enum FluentUI: string
     case ClipboardNumber123 = 'fluent-o-clipboard-number-123';
     case ClipboardOff = 'fluent-o-clipboard-off';
     case ClipboardPaste = 'fluent-o-clipboard-paste';
+    case ClipboardPeople = 'fluent-o-clipboard-people';
     case ClipboardPulse = 'fluent-o-clipboard-pulse';
     case ClipboardSearch = 'fluent-o-clipboard-search';
     case ClipboardSettings = 'fluent-o-clipboard-settings';
@@ -3611,6 +3684,7 @@ enum FluentUI: string
     case CompassTrueNorth = 'fluent-o-compass-true-north';
     case Compose = 'fluent-o-compose';
     case ConferenceRoom = 'fluent-o-conference-room';
+    case ConferenceRoomSparkle = 'fluent-o-conference-room-sparkle';
     case Connected = 'fluent-o-connected';
     case Connector = 'fluent-o-connector';
     case ContactCard = 'fluent-o-contact-card';
@@ -3740,6 +3814,7 @@ enum FluentUI: string
     case DeveloperBoardLightningToolbox = 'fluent-o-developer-board-lightning-toolbox';
     case DeveloperBoardSearch = 'fluent-o-developer-board-search';
     case DeviceEq = 'fluent-o-device-eq';
+    case DeviceEqChevronDown = 'fluent-o-device-eq-chevron-down';
     case DeviceMeetingRoom = 'fluent-o-device-meeting-room';
     case DeviceMeetingRoomAllInOne = 'fluent-o-device-meeting-room-all-in-one';
     case DeviceMeetingRoomBar = 'fluent-o-device-meeting-room-bar';
@@ -3760,6 +3835,7 @@ enum FluentUI: string
     case DismissSquare = 'fluent-o-dismiss-square';
     case DismissSquareMultiple = 'fluent-o-dismiss-square-multiple';
     case Diversity = 'fluent-o-diversity';
+    case DividerHorizontalText = 'fluent-o-divider-horizontal-text';
     case DividerShort = 'fluent-o-divider-short';
     case DividerTall = 'fluent-o-divider-tall';
     case Dock = 'fluent-o-dock';
@@ -3786,6 +3862,7 @@ enum FluentUI: string
     case DocumentCatchUp = 'fluent-o-document-catch-up';
     case DocumentCheckmark = 'fluent-o-document-checkmark';
     case DocumentChevronDouble = 'fluent-o-document-chevron-double';
+    case DocumentCode = 'fluent-o-document-code';
     case DocumentCopy = 'fluent-o-document-copy';
     case DocumentCss = 'fluent-o-document-css';
     case DocumentCsv = 'fluent-o-document-csv';
@@ -3798,6 +3875,7 @@ enum FluentUI: string
     case DocumentEdit = 'fluent-o-document-edit';
     case DocumentEndnote = 'fluent-o-document-endnote';
     case DocumentError = 'fluent-o-document-error';
+    case DocumentExcel = 'fluent-o-document-excel';
     case DocumentFit = 'fluent-o-document-fit';
     case DocumentFlowchart = 'fluent-o-document-flowchart';
     case DocumentFolder = 'fluent-o-document-folder';
@@ -3830,6 +3908,7 @@ enum FluentUI: string
     case DocumentMultipleSync = 'fluent-o-document-multiple-sync';
     case DocumentOnePage = 'fluent-o-document-one-page';
     case DocumentOnePageAdd = 'fluent-o-document-one-page-add';
+    case DocumentOnePageArrowDown = 'fluent-o-document-one-page-arrow-down';
     case DocumentOnePageColumns = 'fluent-o-document-one-page-columns';
     case DocumentOnePageLink = 'fluent-o-document-one-page-link';
     case DocumentOnePageMultiple = 'fluent-o-document-one-page-multiple';
@@ -3847,6 +3926,7 @@ enum FluentUI: string
     case DocumentPercent = 'fluent-o-document-percent';
     case DocumentPerson = 'fluent-o-document-person';
     case DocumentPill = 'fluent-o-document-pill';
+    case DocumentPowerpoint = 'fluent-o-document-powerpoint';
     case DocumentPrint = 'fluent-o-document-print';
     case DocumentProhibited = 'fluent-o-document-prohibited';
     case DocumentQuestionMark = 'fluent-o-document-question-mark';
@@ -3876,7 +3956,9 @@ enum FluentUI: string
     case DocumentTextExtract = 'fluent-o-document-text-extract';
     case DocumentTextLink = 'fluent-o-document-text-link';
     case DocumentTextToolbox = 'fluent-o-document-text-toolbox';
+    case DocumentTheme = 'fluent-o-document-theme';
     case DocumentToolbox = 'fluent-o-document-toolbox';
+    case DocumentTs = 'fluent-o-document-ts';
     case DocumentWidth = 'fluent-o-document-width';
     case DocumentWord = 'fluent-o-document-word';
     case DocumentYml = 'fluent-o-document-yml';
@@ -3884,6 +3966,7 @@ enum FluentUI: string
     case DoorAdd = 'fluent-o-door-add';
     case DoorArrowLeft = 'fluent-o-door-arrow-left';
     case DoorArrowRight = 'fluent-o-door-arrow-right';
+    case DoorSearch = 'fluent-o-door-search';
     case DoorTag = 'fluent-o-door-tag';
     case DoubleSwipeDown = 'fluent-o-double-swipe-down';
     case DoubleSwipeUp = 'fluent-o-double-swipe-up';
@@ -4042,8 +4125,11 @@ enum FluentUI: string
     case FolderList = 'fluent-o-folder-list';
     case FolderMail = 'fluent-o-folder-mail';
     case FolderMultiple = 'fluent-o-folder-multiple';
+    case FolderMultipleCheckmark = 'fluent-o-folder-multiple-checkmark';
     case FolderOpen = 'fluent-o-folder-open';
+    case FolderOpenArrowRight = 'fluent-o-folder-open-arrow-right';
     case FolderOpenDown = 'fluent-o-folder-open-down';
+    case FolderOpenPeople = 'fluent-o-folder-open-people';
     case FolderOpenVertical = 'fluent-o-folder-open-vertical';
     case FolderPeople = 'fluent-o-folder-people';
     case FolderPerson = 'fluent-o-folder-person';
@@ -4051,6 +4137,7 @@ enum FluentUI: string
     case FolderSearch = 'fluent-o-folder-search';
     case FolderSwap = 'fluent-o-folder-swap';
     case FolderSync = 'fluent-o-folder-sync';
+    case FolderWarning = 'fluent-o-folder-warning';
     case FolderZip = 'fluent-o-folder-zip';
     case FontDecrease = 'fluent-o-font-decrease';
     case FontIncrease = 'fluent-o-font-increase';
@@ -4215,6 +4302,7 @@ enum FluentUI: string
     case ImageBorder = 'fluent-o-image-border';
     case ImageCircle = 'fluent-o-image-circle';
     case ImageCopy = 'fluent-o-image-copy';
+    case ImageDesktop = 'fluent-o-image-desktop';
     case ImageDismiss = 'fluent-o-image-dismiss';
     case ImageEdit = 'fluent-o-image-edit';
     case ImageGlobe = 'fluent-o-image-globe';
@@ -4259,6 +4347,8 @@ enum FluentUI: string
     case KeyboardLayoutOneHandedLeft = 'fluent-o-keyboard-layout-one-handed-left';
     case KeyboardLayoutResize = 'fluent-o-keyboard-layout-resize';
     case KeyboardLayoutSplit = 'fluent-o-keyboard-layout-split';
+    case KeyboardMouse = 'fluent-o-keyboard-mouse';
+    case KeyboardMouseOff = 'fluent-o-keyboard-mouse-off';
     case KeyboardOff = 'fluent-o-keyboard-off';
     case KeyboardShift = 'fluent-o-keyboard-shift';
     case KeyboardShiftUppercase = 'fluent-o-keyboard-shift-uppercase';
@@ -4293,6 +4383,7 @@ enum FluentUI: string
     case LayoutColumnTwoSplitRight = 'fluent-o-layout-column-two-split-right';
     case LayoutDynamic = 'fluent-o-layout-dynamic';
     case LayoutInfographic = 'fluent-o-layout-infographic';
+    case LayoutInfographicTwoSparkle = 'fluent-o-layout-infographic-two-sparkle';
     case LayoutRowFour = 'fluent-o-layout-row-four';
     case LayoutRowThree = 'fluent-o-layout-row-three';
     case LayoutRowTwo = 'fluent-o-layout-row-two';
@@ -4496,6 +4587,7 @@ enum FluentUI: string
     case Note = 'fluent-o-note';
     case NoteAdd = 'fluent-o-note-add';
     case NoteEdit = 'fluent-o-note-edit';
+    case NotePeople = 'fluent-o-note-people';
     case NotePin = 'fluent-o-note-pin';
     case Notebook = 'fluent-o-notebook';
     case NotebookAdd = 'fluent-o-notebook-add';
@@ -4503,6 +4595,7 @@ enum FluentUI: string
     case NotebookError = 'fluent-o-notebook-error';
     case NotebookEye = 'fluent-o-notebook-eye';
     case NotebookLightning = 'fluent-o-notebook-lightning';
+    case NotebookPeople = 'fluent-o-notebook-people';
     case NotebookQuestionMark = 'fluent-o-notebook-question-mark';
     case NotebookSection = 'fluent-o-notebook-section';
     case NotebookSectionArrowRight = 'fluent-o-notebook-section-arrow-right';
@@ -4575,6 +4668,7 @@ enum FluentUI: string
     case PanelRightExpand = 'fluent-o-panel-right-expand';
     case PanelRightGallery = 'fluent-o-panel-right-gallery';
     case PanelSeparateWindow = 'fluent-o-panel-separate-window';
+    case PanelSquareRightText = 'fluent-o-panel-square-right-text';
     case PanelTopContract = 'fluent-o-panel-top-contract';
     case PanelTopExpand = 'fluent-o-panel-top-expand';
     case PanelTopGallery = 'fluent-o-panel-top-gallery';
@@ -4747,6 +4841,7 @@ enum FluentUI: string
     case PlugConnectedCheckmark = 'fluent-o-plug-connected-checkmark';
     case PlugConnectedSettings = 'fluent-o-plug-connected-settings';
     case PlugDisconnected = 'fluent-o-plug-disconnected';
+    case PlugPuzzle = 'fluent-o-plug-puzzle';
     case PointScan = 'fluent-o-point-scan';
     case Poll = 'fluent-o-poll';
     case PollHorizontal = 'fluent-o-poll-horizontal';
@@ -4837,6 +4932,8 @@ enum FluentUI: string
     case RectangleLandscapeSyncOff = 'fluent-o-rectangle-landscape-sync-off';
     case RectanglePortrait = 'fluent-o-rectangle-portrait';
     case RectanglePortraitLocationTarget = 'fluent-o-rectangle-portrait-location-target';
+    case RectanglePortraitSlash = 'fluent-o-rectangle-portrait-slash';
+    case RectanglePortraitSlashMultiple = 'fluent-o-rectangle-portrait-slash-multiple';
     case Recycle = 'fluent-o-recycle';
     case Refrigerator = 'fluent-o-refrigerator';
     case RemixAdd = 'fluent-o-remix-add';
@@ -4866,6 +4963,8 @@ enum FluentUI: string
     case Router = 'fluent-o-router';
     case RouterOff = 'fluent-o-router-off';
     case RowChild = 'fluent-o-row-child';
+    case RowThreeFocusBottomPerson = 'fluent-o-row-three-focus-bottom-person';
+    case RowThreeFocusTopPerson = 'fluent-o-row-three-focus-top-person';
     case RowTriple = 'fluent-o-row-triple';
     case Rss = 'fluent-o-rss';
     case Ruler = 'fluent-o-ruler';
@@ -4940,6 +5039,7 @@ enum FluentUI: string
     case ShapeSubtract = 'fluent-o-shape-subtract';
     case ShapeUnion = 'fluent-o-shape-union';
     case Shapes = 'fluent-o-shapes';
+    case ShapesBrush = 'fluent-o-shapes-brush';
     case Share = 'fluent-o-share';
     case ShareAndroid = 'fluent-o-share-android';
     case ShareCloseTray = 'fluent-o-share-close-tray';
@@ -5091,6 +5191,7 @@ enum FluentUI: string
     case SquareMultiple = 'fluent-o-square-multiple';
     case SquareShadow = 'fluent-o-square-shadow';
     case SquareTextArrowRepeatAll = 'fluent-o-square-text-arrow-repeat-all';
+    case SquareWidthHeight = 'fluent-o-square-width-height';
     case SquaresNested = 'fluent-o-squares-nested';
     case Stack = 'fluent-o-stack';
     case StackAdd = 'fluent-o-stack-add';
@@ -5191,6 +5292,7 @@ enum FluentUI: string
     case TableCellsMerge = 'fluent-o-table-cells-merge';
     case TableCellsSplit = 'fluent-o-table-cells-split';
     case TableChecker = 'fluent-o-table-checker';
+    case TableColumnAdd = 'fluent-o-table-column-add';
     case TableColumnTopBottom = 'fluent-o-table-column-top-bottom';
     case TableColumnTopBottomArrowRepeatAll = 'fluent-o-table-column-top-bottom-arrow-repeat-all';
     case TableColumnTopBottomEdit = 'fluent-o-table-column-top-bottom-edit';
@@ -5369,6 +5471,7 @@ enum FluentUI: string
     case TextDirectionRotate90Right = 'fluent-o-text-direction-rotate-90-right';
     case TextDirectionRotate90Rtl = 'fluent-o-text-direction-rotate-90-rtl';
     case TextDirectionVertical = 'fluent-o-text-direction-vertical';
+    case TextDropCap = 'fluent-o-text-drop-cap';
     case TextEditStyle = 'fluent-o-text-edit-style';
     case TextEffects = 'fluent-o-text-effects';
     case TextEffectsSparkle = 'fluent-o-text-effects-sparkle';
@@ -5442,6 +5545,7 @@ enum FluentUI: string
     case TextParagraphDirectionRight = 'fluent-o-text-paragraph-direction-right';
     case TextPercent = 'fluent-o-text-percent';
     case TextPeriodAsterisk = 'fluent-o-text-period-asterisk';
+    case TextPlain = 'fluent-o-text-plain';
     case TextPositionBehind = 'fluent-o-text-position-behind';
     case TextPositionFront = 'fluent-o-text-position-front';
     case TextPositionLine = 'fluent-o-text-position-line';
@@ -5454,6 +5558,8 @@ enum FluentUI: string
     case TextProofingTools = 'fluent-o-text-proofing-tools';
     case TextQuote = 'fluent-o-text-quote';
     case TextQuoteOpening = 'fluent-o-text-quote-opening';
+    case TextReplace = 'fluent-o-text-replace';
+    case TextRich = 'fluent-o-text-rich';
     case TextSortAscending = 'fluent-o-text-sort-ascending';
     case TextSortDescending = 'fluent-o-text-sort-descending';
     case TextStrikethrough = 'fluent-o-text-strikethrough';
@@ -5489,6 +5595,7 @@ enum FluentUI: string
     case TextboxRotate90 = 'fluent-o-textbox-rotate-90';
     case TextboxSettings = 'fluent-o-textbox-settings';
     case Thinking = 'fluent-o-thinking';
+    case ThreatActor = 'fluent-o-threat-actor';
     case ThumbDislike = 'fluent-o-thumb-dislike';
     case ThumbLike = 'fluent-o-thumb-like';
     case ThumbLikeDislike = 'fluent-o-thumb-like-dislike';
@@ -5569,6 +5676,7 @@ enum FluentUI: string
     case VideoBackgroundEffectHorizontal = 'fluent-o-video-background-effect-horizontal';
     case VideoBluetooth = 'fluent-o-video-bluetooth';
     case VideoChat = 'fluent-o-video-chat';
+    case VideoChevronDown = 'fluent-o-video-chevron-down';
     case VideoClip = 'fluent-o-video-clip';
     case VideoClipMultiple = 'fluent-o-video-clip-multiple';
     case VideoClipOff = 'fluent-o-video-clip-off';
@@ -5661,6 +5769,7 @@ enum FluentUI: string
     case WindowAdPerson = 'fluent-o-window-ad-person';
     case WindowApps = 'fluent-o-window-apps';
     case WindowArrowUp = 'fluent-o-window-arrow-up';
+    case WindowArrowUpRight = 'fluent-o-window-arrow-up-right';
     case WindowBrush = 'fluent-o-window-brush';
     case WindowBulletList = 'fluent-o-window-bullet-list';
     case WindowBulletListAdd = 'fluent-o-window-bullet-list-add';
@@ -5683,6 +5792,7 @@ enum FluentUI: string
     case WindowNew = 'fluent-o-window-new';
     case WindowNewRotate180 = 'fluent-o-window-new-rotate-180';
     case WindowPlay = 'fluent-o-window-play';
+    case WindowRectanglePortrait = 'fluent-o-window-rectangle-portrait';
     case WindowSettings = 'fluent-o-window-settings';
     case WindowShield = 'fluent-o-window-shield';
     case WindowText = 'fluent-o-window-text';
